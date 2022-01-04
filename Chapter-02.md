@@ -15,3 +15,32 @@ xUnit : 개발환경(x)에 따라 Unit 테스트를 도와주는 도구
 - JUnit (Java)
 - DBUnit (DB)
 - CppUnit (C++)
+
+## SpringApplication.run
+- 내장 WAS 실행
+- 내장 WAS란 별도로 외부에 WAS를 두지 않고 애플리케이션을 실행할 때 내부에서 WAS를 실행하는 것
+- 서버에 톰캣을 설치할 필요가 없다.
+- 스프링 부트로 만들어진 Jar 파일로 실행하면 된다.
+
+장점 : **언제 어디서나 같은 환경에서 스프링 부트를 배포**
+
+## MockMvc
+- 웹 API를 테스트할 때 사용한다.
+- 스프링 MVC 테스트의 시작점이다.
+- 이 클래스를 통해 HTTP GET, POST 등에 대한 API 테스트를 할 수 있다.
+
+## 롬복 (Lombok)
+롬복은 자바 개발할 때 자주 사용하는 코드 **Getter, Setter, 기본생성자, toString 등을 어노테이션으로 자동 생성**해 준다.
+
+lombok 사용 시 1,2는 프로젝트마다 진행해 주어야 한다.
+1. build.gradle의 dependencies에 롬복 implementation
+2. Enable annotation processing
+3. lombok plugin 설치
+
+### 롬복 Annotation 정리
+@Getter
+- 선언된 모든 필드의 get 메소드를 생성
+
+@RequiredArgsConstructor
+- 선언된 모든 **final** 필드가 포함된 생성자를 생성해 준다.
+- final이 없는 필드는 생성자에 포함되지 않는다.
