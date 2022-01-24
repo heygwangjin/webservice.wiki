@@ -23,3 +23,5 @@
 nohup.out 파일은 실행되는 애플리케이션에서 출력되는 모든 내용을 갖고 있다.
 
 ## 외부 Security 파일 등록하기
+- ClientRegistrationRepository를 생성하려면 clientId와 clientSecret이 필요하다.
+- 위의 두 요소는 로컬 PC에서는 application-oauth.properties에 정보가 있지만 .gitignore에 명시가 되어 있어 깃허브에 해당 내용이 없다. 따라서 ec2 서버에 해당 정보들을 저장해 줘야 한다.
