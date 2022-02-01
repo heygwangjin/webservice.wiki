@@ -54,5 +54,5 @@ Travis CI의 상세한 설정은 프로젝트에 존재하는 .travis.yml 파일
 ### .travis.yml 추가
 
 ### 아마존 리눅스2 터미널 한글 깨짐 오류 수정 방법
-`sudo vim /etc/environment` export LC_ALL=en_US.UTF-8 추가</br>
-`vim ~/.bash_profile` export LC_ALL=en_US.UTF-8 추가
+- `sudo vim /etc/environment` export LC_ALL=en_US.UTF-8 추가
+- `vim ~/.bash_profile` export LC_ALL=en_US.UTF-8 추가
