@@ -56,3 +56,12 @@ Travis CI의 상세한 설정은 프로젝트에 존재하는 .travis.yml 파일
 ### 아마존 리눅스2 터미널 한글 깨짐 오류 수정 방법
 - `sudo vim /etc/environment` export LC_ALL=en_US.UTF-8 추가
 - `vim ~/.bash_profile` export LC_ALL=en_US.UTF-8 추가
+
+## 9.4 Travis CI와 AWS S3, CodeDeploy 연동하기
+
+> AWS의 배포 시스템인 CodeDeploy를 이용하기 전에 배포 대상인 **EC2가 CodeDeploy를 연동 받을 수 있게** IAM 역할을 생성하자
+
+### EC2에 IAM 역할 추가하기
+1. IAM 검색
+2. 역할 탭 클릭
+3. 역할 만들기
