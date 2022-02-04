@@ -36,6 +36,7 @@ xUnit : 개발환경(x)에 따라 Unit 테스트를 도와주는 도구
 **lombok 사용 시 1,2는 프로젝트마다 진행해 주어야 한다.**
 
 **1. build.gradle의 dependencies에 롬복 implementation**
+
 **2. Enable annotation processing**
 3. lombok plugin 설치
 
