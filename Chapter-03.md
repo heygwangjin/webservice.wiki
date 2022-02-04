@@ -37,6 +37,10 @@
             this.status = false;
         }
     }
+
+    public void 주문서비스의_취소이벤트() {
+       order.cancelOrder();
+    }
     ```
 * 값을 변경하여 DB에 삽입하기 위해서는 **해당 이벤트에 맞는 public 메소드를 호출**하여 변경하는 것을 전제로 한다.
 > 웬만하면 Entity의 PK는 Long타입의 Auto_increment를 추천한다.(MySQL기준 bigint)
