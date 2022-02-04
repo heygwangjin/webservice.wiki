@@ -38,6 +38,7 @@ xUnit : 개발환경(x)에 따라 Unit 테스트를 도와주는 도구
 **1. build.gradle의 dependencies에 롬복 implementation**
 
 **2. Enable annotation processing**
+
 3. lombok plugin 설치
 
 ### 롬복 Annotation 정리
