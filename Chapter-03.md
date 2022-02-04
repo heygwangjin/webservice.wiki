@@ -38,9 +38,8 @@
         }
     }
     ```
-* 값을 변경하여 DB에 삽입하기 위해서는 **해당 이벤트에 맞는 public 메소드를 호출**하여 변경하는 것을 전제로 한다.
+* 기본적인 구조는 **생성자**를 통해 최종 값을 채운 후 DB에 삽입하나, 값 변경이 필요한 경우 DB에 삽입하기 위해서는 **해당 이벤트에 맞는 public 메소드를 호출**하여 변경하는 것을 전제로 한다.
   * ```
-    
     public void 주문서비스의_취소이벤트() {
        order.cancelOrder();
     }
@@ -49,6 +48,7 @@
 
 ## @Builder
 * 빌더 클래스는 생성자의 기능과 동일하나, 차이점은 **지금 채워야할 필드가 무엇인지 명확히 지정**이 가능하다.
+* 그렇기 때문에 코드를 실행하기 전에 문제를 찾을 수 있다.
 ```java
 Posts.builder()
         .title(title)
@@ -60,8 +60,8 @@ Posts.builder()
 * Entity 클래스로 DB를 접근하게 해준다.
 * ibatis나 MyBatis 등에서 Dao라고 불리는 DB Layer 접근자이다.
 * JPA에선 Repository라고 부르며 **인터페이스**로 생성한다.
-* 단순히, 인터페이스를 생성 후, JpaRepository<Entity 클래스, PK 타입>를 상속하면 기본적인 CRUD 메소드가 자동으로 생성된다.
-* Entity 클래스와 기본 Entity Repository는 함께 위치해야 한다.
+* 단순히, 인터페이스를 생성 후, **JpaRepository<Entity 클래스, PK 타입>를 상속**하면 기본적인 CRUD 메소드가 자동으로 생성된다.
+* **Entity 클래스와 기본 Entity Repository는 함께 위치해야 한다.**
 
 ## API 만들기
 * API를 만들기 위해서는 총 3개의 클래스가 필요하다.
