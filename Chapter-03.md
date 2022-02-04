@@ -63,7 +63,7 @@ Posts.builder()
 * 단순히, 인터페이스를 생성 후, **JpaRepository<Entity 클래스, PK 타입>를 상속**하면 기본적인 CRUD 메소드가 자동으로 생성된다.
 * **Entity 클래스와 기본 Entity Repository는 함께 위치해야 한다.**
 
-## application.propertie
+## application.properties
 ```
 spring.jpa.show_sql=true // 쿼리 로그 출력
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL57Dialect  // 쿼리 로그 MySQL 버전으로 변경
