@@ -46,3 +46,8 @@ xUnit : 개발환경(x)에 따라 Unit 테스트를 도와주는 도구
 @RequiredArgsConstructor
 - 선언된 모든 **final** 필드가 포함된 생성자를 생성해 준다.
 - final이 없는 필드는 생성자에 포함되지 않는다.
+
+### API 만드는 과정
+1. Dto 클래스를 작성한다.
+2. Controller에 기능에 알맞은 HTTP Method 어노테이션과 URL을 작성한 후, Dto 객체를 생성하여 반환한다.
+3. Test 코드를 작성하여 기능 검증을 한다. (given, when, then)
