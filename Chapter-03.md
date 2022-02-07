@@ -85,10 +85,10 @@ spring.datasource.hikari.username=sa
 * 롬복 어노테이션을 사용하면 해당 클래스의 의존성 관계가 변경될 때마다 생성자 코드를 계속해서 수정하는 번거로움을 해결할 수 있다.
 
 ## Dto 클래스란?
-* Dto(Data transfer object)는 데이터 전달용 객체이다. 주로, Controller와 Service 클래스에서 데이터를 주고 받을 때 사용된다.
+* Dto(Data transfer object)는 **데이터 전달용 객체**이다. 주로, **Controller와 Service 클래스에서 데이터를 주고 받을 때 사용**된다.
 * **Entity 클래스를 Request/Response 클래스로 사용하면 안되기 때문에** 반드시 Dto 클래스를 생성하자.
-  * 왜냐하면 Entity 클래스는 DB와 맞닿은 핵심 클래스이기 때문이다.
-  * 수많은 서비스 클래스나 비즈니스 로직들이 Entity 클래스를 기준으로 동작한다.
+  * 왜냐하면 **Entity 클래스는 DB와 맞닿은 핵심 클래스**이기 때문이다.
+  * 수많은 **서비스 클래스나 비즈니스 로직들이 Entity 클래스를 기준으로 동작**한다.
   * View Layer와 DB Layer의 역할 분리는 철저히 해야한다.
 
 ## JPA 영속성 컨텍스트
